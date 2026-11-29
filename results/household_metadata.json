@@ -1,0 +1,13 @@
+{
+  "raw_rows": 2075259,
+  "blocks": 8157,
+  "train": 4894,
+  "validation": 1631,
+  "test": 1632,
+  "test_start": "2010-01-30 12:00:00",
+  "test_end": "2010-11-26 16:00:00",
+  "source_sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+  "units": "Wh",
+  "target": "hourly submetered energy plus residual active energy",
+  "base_bottom_mae": 269.37804936383765
+}

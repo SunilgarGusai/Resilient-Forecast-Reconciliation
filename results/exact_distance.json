@@ -1,0 +1,16 @@
+{
+  "basic": {
+    "nonzero_binary_vectors": 255,
+    "minimum_support_GF2": 4,
+    "real_integer_witness_support": 4,
+    "real_distance": 4,
+    "universal_erasure_limit": 3
+  },
+  "augmented": {
+    "nonzero_binary_vectors": 255,
+    "minimum_support_GF2": 6,
+    "real_integer_witness_support": 6,
+    "real_distance": 6,
+    "universal_erasure_limit": 5
+  }
+}

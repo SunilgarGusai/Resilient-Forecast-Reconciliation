@@ -1,0 +1,114 @@
+{
+  "raw_rows": 17379,
+  "blocks": 4116,
+  "train": 2469,
+  "validation": 823,
+  "test": 824,
+  "train_end": "2012-03-25 04:00:00",
+  "validation_end": "2012-08-10 08:00:00",
+  "test_start": "2012-08-10 12:00:00",
+  "test_end": "2012-12-31 20:00:00",
+  "source_sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+  "sklearn": "1.9.0",
+  "base_bottom_mae": 40.13881643602338,
+  "base_bottom_rmse": 68.51311408487865,
+  "rank_audit": [
+    {
+      "design": "basic",
+      "erasures": 0,
+      "patterns": 1,
+      "rank_deficient": 0,
+      "witness": null
+    },
+    {
+      "design": "basic",
+      "erasures": 1,
+      "patterns": 15,
+      "rank_deficient": 0,
+      "witness": null
+    },
+    {
+      "design": "basic",
+      "erasures": 2,
+      "patterns": 105,
+      "rank_deficient": 0,
+      "witness": null
+    },
+    {
+      "design": "basic",
+      "erasures": 3,
+      "patterns": 455,
+      "rank_deficient": 0,
+      "witness": null
+    },
+    {
+      "design": "basic",
+      "erasures": 4,
+      "patterns": 1365,
+      "rank_deficient": 30,
+      "witness": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "design": "augmented",
+      "erasures": 0,
+      "patterns": 1,
+      "rank_deficient": 0,
+      "witness": null
+    },
+    {
+      "design": "augmented",
+      "erasures": 1,
+      "patterns": 24,
+      "rank_deficient": 0,
+      "witness": null
+    },
+    {
+      "design": "augmented",
+      "erasures": 2,
+      "patterns": 276,
+      "rank_deficient": 0,
+      "witness": null
+    },
+    {
+      "design": "augmented",
+      "erasures": 3,
+      "patterns": 2024,
+      "rank_deficient": 0,
+      "witness": null
+    },
+    {
+      "design": "augmented",
+      "erasures": 4,
+      "patterns": 10626,
+      "rank_deficient": 0,
+      "witness": null
+    },
+    {
+      "design": "augmented",
+      "erasures": 5,
+      "patterns": 42504,
+      "rank_deficient": 0,
+      "witness": null
+    },
+    {
+      "design": "augmented",
+      "erasures": 6,
+      "patterns": 134596,
+      "rank_deficient": 12,
+      "witness": [
+        0,
+        1,
+        2,
+        3,
+        18,
+        19
+      ]
+    }
+  ],
+  "scenario": "artificial prediction-stream erasures and signed 8-validation-RMSE corruptions, not measured outages"
+}

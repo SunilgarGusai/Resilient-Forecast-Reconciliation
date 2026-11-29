@@ -1,0 +1,19 @@
+# Reproduction protocol
+
+Python 3.11.9.
+
+Run: python -m pip install -r requirements.txt; python run.py; python verify_distance.py
+Data: UCI Bike Sharing dataset 275 (https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset), archive SHA256 b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401. Raw archive acquired by script; no redistribution.
+Protocol: 4-hour nonoverlapping complete blocks, registered/casual hourly counts; exact 1-day and 7-day historical lags; calendar covariates; chronological fit/validation/test (2469/823/824). Independent histogram boosting base forecasts; 15-stream basic and 24-stream overlapping augmented matrices. Validation-derived error scales/covariance. Three seeded artificial corruption and erasure trials; 240 aggregate result rows. Compare OLS, WLS, shrinkage MinT-style GLS and Huber IRLS followed by nonnegative clipping. Rank-deficient cases abstain; MAE conditional on identifiable cases.
+Outputs: results/aggregation_matrix.csv, rank_audit.csv, trials.csv, summary.csv, metadata.json, frozen_forecasts.npz, exact_distance.json (after verifier).
+Exact certificate: GF(2) exhaustive codeword enumeration gives minimum support 4 and 6; an integer checkerboard witness attains each bound. Rank over GF(2) certifies full real rank for integer submatrices. Thus noiseless universal erasure correction up to 3 or 5; unique sparse-error recovery iff 2t+e<d for the full arbitrary-error model. This does NOT guarantee Huber recovery or real forecast accuracy.
+Limitations: 60% extra prediction streams; fixed-number corruption comparisons are not equal corruption proportions; simulated faults, one real dataset, no measured outages. Huber is an established method.
+
+## Exact redundancy frontier and matched-proportion experiments
+Run in order: run.py, verify_distance.py, household.py, matched_failures.py, design_frontier.py, full_frontier.py, exact_frontier.py, optimized_forecasts.py, make_figures.py.
+Additional source: UCI Individual Household Electric Power Consumption dataset 235, DOI 10.24432/C58K54, archive SHA256 9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff. 2075259 original rows, 8157 eligible four-hour blocks. Metered vs residual hourly active energy in Wh. Full source hashes in results metadata.
+Exact frontier: enumerate all 262144 subsets of 18 candidate rows added to 15 mandatory rows. GF(2) and GF(3) rank lower bounds and real ternary witnesses yield matching extrema for every budget (0..18). Real exact frontier is results/exact_exhaustive_frontier.csv. 21 streams are minimal for d=6 within this family; same noiseless five-erasure guarantee as adjacent-pair 24. The MILP-selected 21 design used for statistical evaluation is optimized_21_matrix.csv, not necessarily the first optimal mask in exact enumeration.
+Matched expected failure proportions: 7 conditions x 3 seeds; all four reconcilers; paired common identifiable blocks. Two application domains. Noiseless exact decoder tests are distinct from approximate Huber IRLS, and all faults are simulated. Huber + clipping is not an exact nonnegative optimizer. 21 streams incur lower module count but higher error than 24 in most contaminated scenarios.
+
+## Independent numerical validation
+The paired uncertainty analysis is included in the execution sequence. Independent GF(2) lower bound and real ternary witness verify the actually evaluated 21-stream matrix has distance 6. Every matched-fraction mask retained full column rank; no missing block pairs. Moving-block bootstrap (1000 resamples, 42 eligible blocks, seed-averaged) severe condition paired difference 21 minus 15: bike -25.37 [-27.89,-22.77]; household -150.45 [-160.53,-140.75]. Descriptive ranges only. 

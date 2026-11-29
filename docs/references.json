@@ -1,0 +1,354 @@
+[
+  {
+    "key": "mint",
+    "doi": "10.1080/01621459.2018.1448825",
+    "title": "Optimal Forecast Reconciliation for Hierarchical and Grouped Time Series Through Trace Minimization",
+    "authors": [
+      "Shanika L. Wickramasuriya",
+      "George Athanasopoulos",
+      "Rob J. Hyndman"
+    ],
+    "year": 2019,
+    "journal": "Journal of the American Statistical Association",
+    "volume": "114",
+    "issue": "526",
+    "pages": "804-819",
+    "article": null,
+    "kind": "journal-article"
+  },
+  {
+    "key": "review",
+    "doi": "10.1016/j.ijforecast.2023.10.010",
+    "title": "Forecast reconciliation: A review",
+    "authors": [
+      "George Athanasopoulos",
+      "Rob J. Hyndman",
+      "Nikolaos Kourentzes",
+      "Anastasios Panagiotelis"
+    ],
+    "year": 2024,
+    "journal": "International Journal of Forecasting",
+    "volume": "40",
+    "issue": "2",
+    "pages": "430-456",
+    "article": null,
+    "kind": "journal-article"
+  },
+  {
+    "key": "cross",
+    "doi": "10.1007/s10260-025-00822-z",
+    "title": "Cross-temporal forecast reconciliation: insights on sequential, iterative, and optimal approaches",
+    "authors": [
+      "Daniele Girolimetto",
+      "Tommaso Di Fonzo"
+    ],
+    "year": 2026,
+    "journal": "Statistical Methods & Applications",
+    "volume": "35",
+    "issue": "1",
+    "pages": "161-180",
+    "kind": "journal-article",
+    "source": "https://link.springer.com/article/10.1007/s10260-025-00822-z"
+  },
+  {
+    "key": "robust",
+    "doi": "10.1002/for.70216",
+    "title": "Robust Optimal Reconciliation for Hierarchical Time Series Forecasting With M‐Estimation",
+    "authors": [
+      "Zhichao Wang",
+      "Shanshan Wang",
+      "Wei Cao",
+      "Fei Yang"
+    ],
+    "year": 2026,
+    "journal": "Journal of Forecasting",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "article": "for.70216",
+    "kind": "journal-article"
+  },
+  {
+    "key": "robust2",
+    "doi": null,
+    "title": "Hierarchical Time Series Forecasting with Robust Reconciliation",
+    "authors": [
+      "Shuhei Aikawa",
+      "Aru Suzuki",
+      "Kei Yoshitake",
+      "Kanata Teshigawara",
+      "Akira Iwabuchi",
+      "Ken Kobayashi",
+      "Kazuhide Nakata"
+    ],
+    "year": 2026,
+    "journal": "Transactions on Machine Learning Research",
+    "kind": "journal-article",
+    "source": "https://arxiv.org/abs/2510.20383"
+  },
+  {
+    "key": "cospark",
+    "doi": "10.1109/ISIT.2017.8006527",
+    "title": "Generic cospark of a matrix can be computed in polynomial time",
+    "authors": [
+      "Sichen Zhong",
+      "Yue Zhao"
+    ],
+    "year": 2017,
+    "journal": "2017 IEEE International Symposium on Information Theory (ISIT)",
+    "volume": null,
+    "issue": null,
+    "pages": "246-250",
+    "kind": "proceedings-article"
+  },
+  {
+    "key": "candes",
+    "doi": "10.1109/TIT.2005.858979",
+    "title": "Decoding by Linear Programming",
+    "authors": [
+      "E.J. Candes",
+      "T. Tao"
+    ],
+    "year": 2005,
+    "journal": "IEEE Transactions on Information Theory",
+    "volume": "51",
+    "issue": "12",
+    "pages": "4203-4215",
+    "article": null,
+    "kind": "journal-article"
+  },
+  {
+    "key": "bike",
+    "doi": "10.24432/C5W894",
+    "title": "Bike Sharing",
+    "authors": [
+      "Fanaee-T, Hadi"
+    ],
+    "year": 2013,
+    "publisher": "UCI Machine Learning Repository",
+    "version": null,
+    "kind": "dataset"
+  },
+  {
+    "key": "house",
+    "doi": "10.24432/C58K54",
+    "title": "Individual Household Electric Power Consumption",
+    "authors": [
+      "Georges Hebrail",
+      "Alice Berard"
+    ],
+    "year": 2006,
+    "publisher": "UCI Machine Learning Repository",
+    "version": null,
+    "kind": "dataset"
+  },
+  {
+    "key": "optcombine",
+    "doi": "10.1016/j.csda.2011.03.006",
+    "title": "Optimal combination forecasts for hierarchical time series",
+    "authors": [
+      "Rob J. Hyndman",
+      "Roman A. Ahmed",
+      "George Athanasopoulos",
+      "Han Lin Shang"
+    ],
+    "year": 2011,
+    "venue": "Computational Statistics &amp; Data Analysis",
+    "publisher": "Elsevier BV",
+    "volume": "55",
+    "issue": "9",
+    "pages": "2579-2589",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1016/j.csda.2011.03.006"
+  },
+  {
+    "key": "fastrec",
+    "doi": "10.1016/j.csda.2015.11.007",
+    "title": "Fast computation of reconciled forecasts for hierarchical and grouped time series",
+    "authors": [
+      "Rob J. Hyndman",
+      "Alan J. Lee",
+      "Earo Wang"
+    ],
+    "year": 2016,
+    "venue": "Computational Statistics &amp; Data Analysis",
+    "publisher": "Elsevier BV",
+    "volume": "97",
+    "issue": null,
+    "pages": "16-32",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1016/j.csda.2015.11.007"
+  },
+  {
+    "key": "temporal",
+    "doi": "10.1016/j.ejor.2017.02.046",
+    "title": "Forecasting with temporal hierarchies",
+    "authors": [
+      "George Athanasopoulos",
+      "Rob J. Hyndman",
+      "Nikolaos Kourentzes",
+      "Fotios Petropoulos"
+    ],
+    "year": 2017,
+    "venue": "European Journal of Operational Research",
+    "publisher": "Elsevier BV",
+    "volume": "262",
+    "issue": "1",
+    "pages": "60-74",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1016/j.ejor.2017.02.046"
+  },
+  {
+    "key": "crosstemp",
+    "doi": "10.1016/j.ijforecast.2021.08.004",
+    "title": "Cross-temporal forecast reconciliation: Optimal combination method and heuristic alternatives",
+    "authors": [
+      "Tommaso Di Fonzo",
+      "Daniele Girolimetto"
+    ],
+    "year": 2023,
+    "venue": "International Journal of Forecasting",
+    "publisher": "Elsevier BV",
+    "volume": "39",
+    "issue": "1",
+    "pages": "39-57",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1016/j.ijforecast.2021.08.004"
+  },
+  {
+    "key": "geometry",
+    "doi": "10.1016/j.ijforecast.2020.06.004",
+    "title": "Forecast reconciliation: A geometric view with new insights on bias correction",
+    "authors": [
+      "Anastasios Panagiotelis",
+      "George Athanasopoulos",
+      "Puwasala Gamakumara",
+      "Rob J. Hyndman"
+    ],
+    "year": 2021,
+    "venue": "International Journal of Forecasting",
+    "publisher": "Elsevier BV",
+    "volume": "37",
+    "issue": "1",
+    "pages": "343-359",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1016/j.ijforecast.2020.06.004"
+  },
+  {
+    "key": "immutable",
+    "doi": "10.1016/j.ejor.2022.11.035",
+    "title": "Optimal reconciliation with immutable forecasts",
+    "authors": [
+      "Bohan Zhang",
+      "Yanfei Kang",
+      "Anastasios Panagiotelis",
+      "Feng Li"
+    ],
+    "year": 2023,
+    "venue": "European Journal of Operational Research",
+    "publisher": "Elsevier BV",
+    "volume": "308",
+    "issue": "2",
+    "pages": "650-660",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1016/j.ejor.2022.11.035"
+  },
+  {
+    "key": "reconcile",
+    "doi": "10.1007/s11222-020-09930-0",
+    "title": "Optimal non-negative forecast reconciliation",
+    "authors": [
+      "Shanika L. Wickramasuriya",
+      "Berwin A. Turlach",
+      "Rob J. Hyndman"
+    ],
+    "year": 2020,
+    "venue": "Statistics and Computing",
+    "publisher": "Springer Science and Business Media LLC",
+    "volume": "30",
+    "issue": "5",
+    "pages": "1167-1182",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1007/s11222-020-09930-0"
+  },
+  {
+    "key": "selection",
+    "doi": "10.1016/j.ejor.2024.12.004",
+    "title": "Optimal forecast reconciliation with time series selection",
+    "authors": [
+      "Xiaoqian Wang",
+      "Rob J. Hyndman",
+      "Shanika L. Wickramasuriya"
+    ],
+    "year": 2025,
+    "venue": "European Journal of Operational Research",
+    "publisher": "Elsevier BV",
+    "volume": "323",
+    "issue": "2",
+    "pages": "455-470",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1016/j.ejor.2024.12.004"
+  },
+  {
+    "key": "fawzi",
+    "doi": "10.1109/tac.2014.2303233",
+    "title": "Secure Estimation and Control for Cyber-Physical Systems Under Adversarial Attacks",
+    "authors": [
+      "Hamza Fawzi",
+      "Paulo Tabuada",
+      "Suhas Diggavi"
+    ],
+    "year": 2014,
+    "venue": "IEEE Transactions on Automatic Control",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "volume": "59",
+    "issue": "6",
+    "pages": "1454-1467",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1109/tac.2014.2303233"
+  },
+  {
+    "key": "huber",
+    "doi": "10.1214/aoms/1177703732",
+    "title": "Robust Estimation of a Location Parameter",
+    "authors": [
+      "Peter J. Huber"
+    ],
+    "year": 1964,
+    "venue": "The Annals of Mathematical Statistics",
+    "publisher": "Institute of Mathematical Statistics",
+    "volume": "35",
+    "issue": "1",
+    "pages": "73-101",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1214/aoms/1177703732"
+  },
+  {
+    "key": "ledoit",
+    "doi": "10.1016/s0047-259x(03)00096-4",
+    "title": "A well-conditioned estimator for large-dimensional covariance matrices",
+    "authors": [
+      "Olivier Ledoit",
+      "Michael Wolf"
+    ],
+    "year": 2004,
+    "venue": "Journal of Multivariate Analysis",
+    "publisher": "Elsevier BV",
+    "volume": "88",
+    "issue": "2",
+    "pages": "365-411",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1016/s0047-259x(03)00096-4"
+  }
+]

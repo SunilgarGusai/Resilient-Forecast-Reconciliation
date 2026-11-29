@@ -1,0 +1,13 @@
+design,erasures,patterns,rank_deficient,witness
+basic,0,1,0,
+basic,1,15,0,
+basic,2,105,0,
+basic,3,455,0,
+basic,4,1365,30,"[0, 1, 2, 3]"
+augmented,0,1,0,
+augmented,1,24,0,
+augmented,2,276,0,
+augmented,3,2024,0,
+augmented,4,10626,0,
+augmented,5,42504,0,
+augmented,6,134596,12,"[0, 1, 2, 3, 18, 19]"
