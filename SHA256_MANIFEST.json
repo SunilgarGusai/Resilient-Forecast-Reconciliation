@@ -1,6 +1,8 @@
 {
   ".gitignore": "4e8fcd7834488bf55463aa7cf1df4af8094ce75e38c2f4724064875216fd3ae8",
-  "CITATION.cff": "f33015d621d72f5da23ce704a316cf484d75e8033f6114200337d62a6cba9daf",
+  "CITATION.cff": "3ff48887b8bcbf00a38d0e1c48603f9b8c1bed2349bea2e263d54df472737cdf",
+  "README.md": "de29f435e80200e3ce5a55ee456d8e1d8e1828fd5b35ce045fbcf04bf71c17ad",
+  "RUN_ALL.cmd": "8ee8b136c19b3b6c3506966247ec4c9a9f887c18c66077a1299bb84558090fba",
   "data/README.md": "5948d9909e312ef6b366e553f3b7717bb7b9dbd99d274bf0952c54c8715027fd",
   "design_frontier.py": "6529a2d128a965a6f8a4c73ab6ea175f065e00ef4fb170eb4d18c9960a973706",
   "docs/assets/hero.gif": "0d0531f42a8f6c286aad95898f68aa2862797f3fa8aa7f93c489bfad0f764085",
@@ -20,7 +22,6 @@
   "matched_failures.py": "97811b4d6a8371ffafd265d3411013d9719ea4bee9b2cbab3d4e49a4fb256517",
   "optimized_forecasts.py": "78078b8752beea6884680477f3b04bf2cab00878cea9ec9fa0adeca00ba32854",
   "paired_uncertainty.py": "d91e52db0a5c8125cbaeffb73e041ea1a72ba6aed09cb4d38c5deba4f40f8d1f",
-  "README.md": "291d9f67158281b11b37afe40b80c7bd7dc88f52c4e9651becae281fde65a7d0",
   "requirements.txt": "791ac8a7fb8421697fb9a74c40b8954cc9670d49bf514aa4afb0f60c6a2da4c8",
   "results/aggregation_matrix.csv": "77d468238ceba1de3ca1ad6a8169e96a82781df78c672942bbd728e1b1a80961",
   "results/bike_matched_paired.csv": "01e7c4bd6c59e6ccce700e734000c2b32a28588b2af3352c244a0a8e01519911",
@@ -31,6 +32,8 @@
   "results/bike_three_design_summary.csv": "ef8007cee45cd178da3c5b888d7c5fc0c844ae00ca71f7006e9da172134bf4a9",
   "results/exact_distance.json": "07b764acdd9d578a20fb3f160e9df9ce9f0fccc684a324932a1af280d2669341",
   "results/exact_exhaustive_frontier.csv": "3f48df0d3ea7c309eb4564567e6c59443af34045df710aec4c7ca4a4bd9ab593",
+  "results/forecast_paired_uncertainty.csv": "991bfa845dc98f46108bedc760f013758f5f1721b6cdd794f797499bbfdbf35b",
+  "results/forecast_severe_estimator_summary.csv": "dd6cd6300c02aa5dac70355eb186a9c4f714457662e473cd2305e3831642f893",
   "results/full_design_frontier.csv": "ba655ad4d2086fd508ca365fe6e880b8e0f3b9f83d2b915344f30b7eb12f7027",
   "results/household_matched_paired.csv": "a3612cd964b8eadb5f6825f9738a21b96b146c02cf9b65bd27f8b1063d298b80",
   "results/household_matched_summary.csv": "4e93d6ac67daca5d98c1d4c6360813aa15e18ac9ae4f4c2ca586aa4e044c3cf8",
@@ -49,7 +52,7 @@
   "results/summary.csv": "74cb66dedaee8c98579c56ed6f7ea9672cb85de1697dfd248de280ec1c195808",
   "results/trials.csv": "92a98560b13a918acd512e1fecb53c9f22620ee4aa657dbd30f7835c2b26ea95",
   "run.py": "7451fbd0d5a53eb0a074dd2f136e8bafdfc3c3ff14c599bd0b6029479a204d55",
-  "RUN_ALL.cmd": "8ee8b136c19b3b6c3506966247ec4c9a9f887c18c66077a1299bb84558090fba",
+  "summarize_results.py": "d4c961089e524a5e5df563ba57b7febe6fe66bdb8dffe406efde520c29dcc61a",
   "verify_distance.py": "2950fc662b3ff4dc17825c1c35f19df391b8a0f253f35e0873a4a4c359a27660",
   "verify_snapshot.py": "6db87818169e1aa90e8b39db623c53968bcae923ea2816d51aef1f68d3d3f03f"
 }

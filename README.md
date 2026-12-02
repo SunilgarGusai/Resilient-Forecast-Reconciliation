@@ -30,6 +30,13 @@ For a matrix S, d(S)=min over nonzero z of support size of Sz. Finite-field rank
 
 [Research figure](figures/exact_frontier.png) · [Complete result tables](results/)
 
+## Additional result summaries
+
+- [Forecast paired uncertainty](results/forecast_paired_uncertainty.csv)
+- [Forecast severe estimator summary](results/forecast_severe_estimator_summary.csv)
+
+Regenerate these summaries from the included result tables by running summarize_results.py.
+
 ## Data and environment
 
 [UCI Bike Sharing](https://doi.org/10.24432/C5W894) and [UCI Individual Household Electric Power Consumption](https://doi.org/10.24432/C58K54). Source archives are acquired by the scripts; see result metadata for checksums and chronological splits.
@@ -72,7 +79,7 @@ The 21-stream optimum is restricted to the specified 18-candidate family. The ex
 
 ## Citation
 
-Cite the repository and exact commit used. [CITATION.cff](CITATION.cff) identifies the software repository contact, not the author list of a research publication. Bibliographic sources are listed in [references.json](docs/references.json).
+Cite the repository and exact commit used. [CITATION.cff](CITATION.cff) records the research companion citation and author order. Bibliographic sources are listed in [references.json](docs/references.json).
 
 ## Contact
 
