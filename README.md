@@ -77,6 +77,19 @@ The checksum verifier checks the distributed snapshot before experiments modify 
 
 The 21-stream optimum is restricted to the specified 18-candidate family. The exact recovery condition assumes noiseless coherent observations, not Huber performance. Faults are simulated; 24 streams often outperform 21 in noisy contaminated scenarios.
 
+## Authors
+
+**Associated manuscript:** Error-Correcting Forecast Redundancy: Optimal Stream Selection and Robust Hierarchical Reconciliation (prepared for MCT4SD Cape Town).
+
+1. **Sunilgar Gusai** — corresponding author
+2. **Vivek Gondalia**
+3. **Mahadityasinh Sarvaiya**
+4. **Tejas Chauhan**
+5. **Hardik Chavda**
+6. **Tirth Bhadesiya**
+
+Affiliations: Faculty of Computer Applications, Marwadi University, Rajkot, India; Mahadityasinh Sarvaiya — Department of Mathematics, Marwadi University, Rajkot, India.
+
 ## Citation
 
 Cite the repository and exact commit used. [CITATION.cff](CITATION.cff) records the research companion citation and author order. Bibliographic sources are listed in [references.json](docs/references.json).
